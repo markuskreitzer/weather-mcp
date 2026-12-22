@@ -37,3 +37,6 @@ packages = ["mcp_weather"]
 
 [project.scripts]
 mcp-weather = "mcp_weather.weather:mcp.run"
+
+[tool.uv]
+constraint-dependencies = ["dnspython>=2.9.2", "opentelemetry-api>=1.45.2"]
